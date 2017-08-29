@@ -22,7 +22,7 @@ Launches a shell in the web container.
 Launches a shell in the backend container.
 
 ### docker:ssh-mongo
-Launches a shell in the mongo db container.
+Launches a shell in the MongoDB container.
 
 ### status
 Returns the status of the three containers.
