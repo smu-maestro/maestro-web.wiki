@@ -25,21 +25,21 @@ If you need to just list all the returned ObjectId's for later queries, you need
 
 This is a promise. You can either use callbacks or promises to extract the data. Using promises, if you want to just print the returned ObjectIds, it looks like this:
 
-`query.find()
-.then((results) => {
-  results.forEach((result) => {
-    console.log(result.id);
-  });
-});`
+    query.find()
+    .then((results) => {
+      results.forEach((result) => {
+        console.log(result.id);
+      });
+    });
 
 If you want to get the first lesson, one way of doing that is: 
 
-`var query = new Parse.Query('lesson');
-query.find().then((results) => {
-  return query.get(results[0].id);
-}).then((result) => {
-  console.log(result.attributes);
-});`
+    var query = new Parse.Query('lesson');
+    query.find().then((results) => {
+      return query.get(results[0].id);
+    }).then((result) => {
+      console.log(result.attributes);
+    });
 
 Notice that instead of using find() to get the individual lesson, you use .get(). This function takes a single parameter: the ObjectId you're looking for. If you wanted to query a different object type, you would create a second query inside the first promise.
 
