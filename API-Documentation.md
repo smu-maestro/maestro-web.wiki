@@ -17,8 +17,8 @@ import { Parse } from 'parse' //ES6 module
 Afterwards, to configure Parse, you need to add the following lines, replacing the serverURL if needed:
 
 ```
-Parse.initialize('maestroBackend');
-Parse.serverURL = 'http://localhost:1337/parse';
+Parse.initialize('maestro');
+Parse.serverURL = 'http://localhost:3308/parse';
 ```
 
 To query the database, you need to create a query object that takes the object name you're looking for in the constructor:
